@@ -1,0 +1,14 @@
+__pycache__/
+/.git/
+/apk/
+/CustomScripts/build/
+/CustomScripts/dist/
+/CustomScripts/nbproject/private/
+/chrome/
+/examples/
+/sw-examples/
+*.apk
+.gitignore
+.dockerignore
+Dockerfile
+README.md

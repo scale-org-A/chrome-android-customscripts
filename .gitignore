@@ -1,0 +1,6 @@
+__pycache__/
+/CustomScripts/build/
+/CustomScripts/dist/
+/CustomScripts/nbproject/private/
+/apk/
+/chrome/

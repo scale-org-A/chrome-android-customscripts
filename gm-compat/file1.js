@@ -1,0 +1,1 @@
+console.log('should be included 3 times');
